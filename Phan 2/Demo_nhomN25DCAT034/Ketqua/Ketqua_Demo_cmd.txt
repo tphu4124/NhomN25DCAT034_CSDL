@@ -1,0 +1,156 @@
+PS C:\Users\Admin\Downloads\DEMO> .\BAT_DAU.cmd
+NHOM N25DCAT034 - C++ / ODBC / SQL SERVER 2022 - WINDOWS AUTHENTICATION
+Server name giong SSMS [.]: 
+Database: sql_programming_demo_nhomN25DCAT034
+Driver: ODBC Driver 18 for SQL Server
+Ket noi SQL Server thanh cong!
+
+===== DEMO NHOM N25DCAT034 =====
+1. Tim nhan vien
+2. Liet ke theo phong
+3. Tang luong
+4. Goi stored procedure
+5. SQL sai va sua
+0. Thoat
+Chon: 1
+Nhap MSSV: N25DCAT042
+Ma: N25DCAT042 | Ten: Phạm Minh Tài | Luong: 12000.00 | Phong: 5
+So nhan vien: 1
+
+===== DEMO NHOM N25DCAT034 =====
+1. Tim nhan vien
+2. Liet ke theo phong
+3. Tang luong
+4. Goi stored procedure
+5. SQL sai va sua
+0. Thoat
+Chon: 1
+Nhap MSSV: N25DCAT046
+Ma: N25DCAT046 | Ten: Phạm Võ Hoàng Thắng | Luong: 13000.00 | Phong: 5
+So nhan vien: 1
+
+===== DEMO NHOM N25DCAT034 =====
+1. Tim nhan vien
+2. Liet ke theo phong
+3. Tang luong
+4. Goi stored procedure
+5. SQL sai va sua
+0. Thoat
+Chon: 1  
+Nhap MSSV: N25DCAT099
+So nhan vien: 0
+
+===== DEMO NHOM N25DCAT034 =====
+1. Tim nhan vien
+2. Liet ke theo phong
+3. Tang luong
+4. Goi stored procedure
+5. SQL sai va sua
+0. Thoat
+Chon: 2
+Nhap ma phong: 5
+Ma: N25DCAT035 | Ten: Thân Nguyễn Tấn Phú | Luong: 15000.00 | Phong: 5
+Ma: N25DCAT042 | Ten: Phạm Minh Tài | Luong: 12000.00 | Phong: 5
+Ma: N25DCAT046 | Ten: Phạm Võ Hoàng Thắng | Luong: 13000.00 | Phong: 5
+So nhan vien: 3
+
+===== DEMO NHOM N25DCAT034 =====
+1. Tim nhan vien
+2. Liet ke theo phong
+3. Tang luong
+4. Goi stored procedure
+5. SQL sai va sua
+0. Thoat
+Chon: 2
+Nhap ma phong: 7
+Ma: N25DCAT034 | Ten: Lê Hồng Phong | Luong: 16000.00 | Phong: 7
+Ma: N25DCAT055 | Ten: Nguyễn Quang Trung | Luong: 14000.00 | Phong: 7
+So nhan vien: 2
+
+===== DEMO NHOM N25DCAT034 =====
+1. Tim nhan vien
+2. Liet ke theo phong
+3. Tang luong
+4. Goi stored procedure
+5. SQL sai va sua
+0. Thoat
+Chon: 2
+Nhap ma phong: 99
+So nhan vien: 0
+
+===== DEMO NHOM N25DCAT034 =====
+1. Tim nhan vien
+2. Liet ke theo phong
+3. Tang luong
+4. Goi stored procedure
+5. SQL sai va sua
+0. Thoat
+Chon: 3
+Nhap MSSV: N25DCAT042
+So tien tang (vd 500.00): 500
+So hang cap nhat: 1
+
+===== DEMO NHOM N25DCAT034 =====
+1. Tim nhan vien
+2. Liet ke theo phong
+3. Tang luong
+4. Goi stored procedure
+5. SQL sai va sua
+0. Thoat
+Chon: 1
+Nhap MSSV: N25DCAT042
+Ma: N25DCAT042 | Ten: Phạm Minh Tài | Luong: 12500.00 | Phong: 5
+So nhan vien: 1
+
+===== DEMO NHOM N25DCAT034 =====
+1. Tim nhan vien
+2. Liet ke theo phong
+3. Tang luong
+4. Goi stored procedure
+5. SQL sai va sua
+0. Thoat
+Chon: 4
+Nhap ma phong: 7
+So tien tang: 500
+So nhan vien duoc tang luong: 2
+
+===== DEMO NHOM N25DCAT034 =====
+1. Tim nhan vien
+2. Liet ke theo phong
+3. Tang luong
+4. Goi stored procedure
+5. SQL sai va sua
+0. Thoat
+Chon: 2
+Nhap ma phong: 7
+Ma: N25DCAT034 | Ten: Lê Hồng Phong | Luong: 16500.00 | Phong: 7
+Ma: N25DCAT055 | Ten: Nguyễn Quang Trung | Luong: 14500.00 | Phong: 7
+So nhan vien: 2
+
+===== DEMO NHOM N25DCAT034 =====
+1. Tim nhan vien
+2. Liet ke theo phong
+3. Tang luong
+4. Goi stored procedure
+5. SQL sai va sua
+0. Thoat
+Chon: 5
+Cau SQL sai: SELEC Ssn,Lname,Salary,Dno FROM EMPLOYEE
+SQLSTATE: 42000 | [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near the keyword 'FROM'.
+Sua lai thanh SELECT:
+Ma: N25DCAT034 | Ten: Lê Hồng Phong | Luong: 16500.00 | Phong: 7
+Ma: N25DCAT035 | Ten: Thân Nguyễn Tấn Phú | Luong: 15000.00 | Phong: 5
+Ma: N25DCAT042 | Ten: Phạm Minh Tài | Luong: 12500.00 | Phong: 5
+Ma: N25DCAT046 | Ten: Phạm Võ Hoàng Thắng | Luong: 13000.00 | Phong: 5
+Ma: N25DCAT055 | Ten: Nguyễn Quang Trung | Luong: 14500.00 | Phong: 7
+So nhan vien: 5
+
+===== DEMO NHOM N25DCAT034 =====
+1. Tim nhan vien
+2. Liet ke theo phong
+3. Tang luong
+4. Goi stored procedure
+5. SQL sai va sua
+0. Thoat
+Chon: 0
+Press any key to continue . . . 
